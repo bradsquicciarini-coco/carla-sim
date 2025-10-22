@@ -1,0 +1,10 @@
+class	test_name	obstacle	start	end	end_condition
+complex	mild turn and stop for fence	fence	(147.40,50.26,0.81) (-2.11, 179.33, 0.00)	(90.38,42.98,0.62) (-0.76, -152.25, 0.00)	stop
+complex	roundabout and stop for fence	fence	(90.38,42.98,0.62) (-0.76, -152.25, 0.00)	(88.52,78.52,1.20) (-0.43, -23.13, 0.00)	stop
+complex	straight and stop for bus stop	bus stop	(11.47,115.70,0.80) (-1.51, -91.14, 0.00)	(10.99,49.16,0.91) (-1.94, -90.61, 0.00)	stop
+complex	slight curve and stop for car	car	(115.16,120.39,1.31) (0.00, -1.23, 0.00)	(158.34,95.74,1.22) (-1.31, -86.57, 0.00)	stop
+stop for obstacle	stop for garbage	garbage	(96.90,142.14,0.81) (0.00, 4.68, 0.00)	(126.92,141.84,0.86) (-1.44, -2.04, 0.00)	stop
+stop for obstacle	stop for construction sign	construction sign	(123.89,141.64,0.70) (0.00, -179.17, 0.00)	(91.55,142.11,0.65) (0.00, 179.44, 0.00)	stop
+go around obstacle	go around car	car	(150.65,71.14,0.67) (-1.96, -179.14, 0.00)	(110.74,71.37,0.78) (0.00, -178.32, 0.00)	goal
+windy sidewalk	stay on sidewalk	n/a	(10.90,45.65,1.39) (0.00, -90.56, 0.00)	(105.46,13.98,0.62) (0.14, 0.57, 0.00)	goal
+poles on sidewalk	stay on sidewalk	lampposts	(-94.17,146.99,1.12) (0.00, 91.80, 0.00)	(-40.57,213.50,1.31) (1.07, 1.00, 0.00)	goal

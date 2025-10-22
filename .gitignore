@@ -1,0 +1,6 @@
+__pycache__
+acados
+c_generated_code/
+saved-evals
+models
+acados_ocp.json

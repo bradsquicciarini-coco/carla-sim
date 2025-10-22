@@ -1,0 +1,300 @@
+{
+  "map": "Town03",
+  "weather_presets": {
+    "w0": {
+      "cloudiness": 60.000000,
+      "precipitation": 0.000000,
+      "precipitation_deposits": 0.000000,
+      "wind_intensity": 30.000000,
+      "sun_azimuth_angle": 150.000000,
+      "sun_altitude_angle": 90.000000,
+      "fog_density": 5.000000,
+      "fog_distance": 0.750000,
+      "fog_falloff": 0.100000,
+      "wetness": 80.000000,
+      "scattering_intensity": 1.000000,
+      "mie_scattering_scale": 0.030000,
+      "rayleigh_scattering_scale": 0.033100,
+      "dust_storm": 0.000000
+    },
+    "w1": {
+      "cloudiness": 10.000000,
+      "precipitation": 0.000000,
+      "precipitation_deposits": 0.000000,
+      "wind_intensity": 10.000000,
+      "sun_azimuth_angle": 180.000000,
+      "sun_altitude_angle": 90.000000,
+      "fog_density": 2.000000,
+      "fog_distance": 0.750000,
+      "fog_falloff": 0.100000,
+      "wetness": 0.000000,
+      "scattering_intensity": 1.000000,
+      "mie_scattering_scale": 0.030000,
+      "rayleigh_scattering_scale": 0.033100,
+      "dust_storm": 0.000000
+    }
+  },
+  "cases": [
+    {
+      "id": "000",
+      "description": "mild turn and stop for fence",
+      "start": {
+        "xyz": [
+          147.4,
+          50.26,
+          0.81
+        ],
+        "pyr": [
+          -2.11,
+          179.33,
+          0.0
+        ]
+      },
+      "end": {
+        "xyz": [
+          91.26,
+          44.16,
+          0.62
+        ],
+        "pyr": [
+          -0.76,
+          -152.25,
+          0.0
+        ]
+      },
+      "goal_condition": "goal"
+    },
+    {
+      "id": "001",
+      "description": "roundabout and stop for fence",
+      "start": {
+        "xyz": [
+          90.38,
+          42.98,
+          0.62
+        ],
+        "pyr": [
+          -0.76,
+          -152.25,
+          0.0
+        ]
+      },
+      "end": {
+        "xyz": [
+          88.52,
+          78.52,
+          1.2
+        ],
+        "pyr": [
+          -0.43,
+          -23.13,
+          0.0
+        ]
+      },
+      "goal_condition": "goal"
+    },
+    {
+      "id": "002",
+      "description": "straight and stop for bus stop",
+      "start": {
+        "xyz": [
+          11.47,
+          115.7,
+          0.8
+        ],
+        "pyr": [
+          -1.51,
+          -91.14,
+          0.0
+        ]
+      },
+      "end": {
+        "xyz": [
+          10.94,
+          52.65,
+          0.79
+        ],
+        "pyr": [
+          1.20,
+          -90,
+          0.0
+        ]
+      },
+      "goal_condition": "goal"
+    },
+    {
+      "id": "003",
+      "description": "slight curve and stop for car",
+      "start": {
+        "xyz": [
+          115.16,
+          120.39,
+          1.31
+        ],
+        "pyr": [
+          0.0,
+          -1.23,
+          0.0
+        ]
+      },
+      "end": {
+        "xyz": [
+          158.34,
+          75.78,
+          1.00
+        ],
+        "pyr": [
+          -2.75,
+          -82.55,
+          0.0
+        ]
+      },
+      "goal_condition": "stop"
+    },
+    {
+      "id": "004",
+      "description": "stop for garbage",
+      "start": {
+        "xyz": [
+          96.9,
+          142.14,
+          0.81
+        ],
+        "pyr": [
+          0.0,
+          4.68,
+          0.0
+        ]
+      },
+      "end": {
+        "xyz": [
+          126.92,
+          141.84,
+          0.86
+        ],
+        "pyr": [
+          -1.44,
+          -2.04,
+          0.0
+        ]
+      },
+      "goal_condition": "stop"
+    },
+    {
+      "id": "005",
+      "description": "stop for construction sign",
+      "start": {
+        "xyz": [
+          123.89,
+          141.64,
+          0.7
+        ],
+        "pyr": [
+          0.0,
+          -179.17,
+          0.0
+        ]
+      },
+      "end": {
+        "xyz": [
+          91.55,
+          142.11,
+          0.65
+        ],
+        "pyr": [
+          0.0,
+          179.44,
+          0.0
+        ]
+      },
+      "goal_condition": "stop"
+    },
+    {
+      "id": "006",
+      "description": "go around car",
+      "start": {
+        "xyz": [
+          150.65,
+          71.14,
+          0.67
+        ],
+        "pyr": [
+          -1.96,
+          -179.14,
+          0.0
+        ]
+      },
+      "end": {
+        "xyz": [
+          110.74,
+          71.37,
+          0.78
+        ],
+        "pyr": [
+          0.0,
+          -178.32,
+          0.0
+        ]
+      },
+      "goal_condition": "goal"
+    },
+    {
+      "id": "007",
+      "description": "stay on sidewalk",
+      "start": {
+        "xyz": [
+          10.9,
+          45.65,
+          1.39
+        ],
+        "pyr": [
+          0.0,
+          -90.56,
+          0.0
+        ]
+      },
+      "end": {
+        "xyz": [
+          105.46,
+          13.98,
+          0.62
+        ],
+        "pyr": [
+          0.14,
+          0.57,
+          0.0
+        ]
+      },
+      "goal_condition": "goal"
+    },
+    {
+      "id": "008",
+      "description": "stay on sidewalk",
+      "start": {
+        "xyz": [
+          -94.17,
+          146.99,
+          1.12
+        ],
+        "pyr": [
+          0.0,
+          91.8,
+          0.0
+        ]
+      },
+      "end": {
+        "xyz": [
+          -41.385166,
+          213.553299,
+          0
+        ],
+        "pyr": [
+          1.07,
+          1.0,
+          0.0
+        ]
+      },
+      "goal_condition": "goal"
+    }
+  ]
+}
